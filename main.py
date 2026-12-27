@@ -3,6 +3,11 @@
 
 Writes a single sentence (at most 240 characters) to entry.txt inside
 MAKEFUN_OUTPUT_DIR (default /output) and prints it.
+
+Finisher note: the second alarm is the negotiation, the made bed and
+the stretching are the campaign promises, and the thumb checking the
+weather for the third time is the actual government. Stdlib only,
+deterministic.
 """
 
 import os

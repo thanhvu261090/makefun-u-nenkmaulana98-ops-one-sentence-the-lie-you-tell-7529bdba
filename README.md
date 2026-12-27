@@ -10,6 +10,12 @@ Each entry is one single sentence of at most 240 characters: the small lie
 the entrant tells themselves every morning to get through the day, with no
 explanation and no second sentence.
 
+## Finisher note
+
+The second alarm is the negotiation, the made bed and the stretching
+are the campaign promises, and the thumb checking the weather for the
+third time is the actual government.
+
 ## Run
 
 ```bash
